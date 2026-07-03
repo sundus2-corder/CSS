@@ -1,0 +1,27 @@
+table{
+    border: 2px solid black;
+    width: 400px;
+    height: 300px;
+    text-align: center;
+    border-collapse: collapse;
+    margin: 50px auto;
+    color: #242722;
+}
+tr:hover{
+    background-color: aqua;
+    cursor: pointer;
+    transform: scale(1.0);
+    margin: 20px 10px 20px 10px;
+    padding: 2px;
+    transition: 0.5s;
+    
+}
+.row3{
+    empty-cells: hide;
+}
+.head:hover{
+    background-color: bisque;
+    transform: scale(1.1);
+    border-collapse: collapse;
+    transition: 0.3s;
+}
